@@ -1,0 +1,22 @@
+{
+  "name": "yocto-compat-doctor",
+  "version": "0.1.0",
+  "description": "Check host GCC/glibc compatibility against Yocto BSP branches before running bitbake",
+  "bin": { "yocto-compat-doctor": "./dist/index.js" },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/index.ts",
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.0.0",
+    "execa": "^5.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
